@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What Cannot Be Named | A DMD 400 Capstone Exhibition</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A media-literacy analysis arguing that the horror of Shin Godzilla (2016) is the institutional apparatus that cannot tolerate an unclassifiable existence, not the creature. Chase von Beulwitz, DMD 400, Penn State World Campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#000;--char:#1b1a1b;--char2:#262426;--burg:#6d1426;--burg2:#8f2238;--ivory:#ece4d3;--mute:#b9b0a0;--line:#3a3639;
+--disp:'Bodoni Moda','Didot','Bodoni 72',Georgia,serif;--body:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--char);color:var(--ivory);font:18px/1.7 var(--body);}
+a{color:var(--ivory);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:#fff}
+:focus-visible{outline:3px solid #f1d9a0;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ivory);color:#000;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:0}
+header.bar{position:sticky;top:0;z-index:20;background:var(--black);border-bottom:1px solid var(--burg);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem clamp(1rem,4vw,3rem)}
+.brand{font:500 1.1rem var(--disp);font-style:italic;color:var(--ivory);text-decoration:none;white-space:nowrap}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem;flex-wrap:wrap}
+nav a{display:block;padding:.45rem .7rem;text-decoration:none;font-size:.92rem;color:var(--mute);border-bottom:2px solid transparent}
+nav a:hover{color:var(--ivory)}
+nav a[aria-current=page]{color:var(--ivory);border-bottom-color:var(--burg2)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--ivory);padding:.5rem .8rem;font:inherit;font-size:.9rem;border-radius:2px}
+@media(max-width:1180px){#menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--black);border-bottom:1px solid var(--burg);padding:.5rem 1rem 1rem}nav.open{display:block}nav ul{flex-direction:column}nav a{padding:.8rem .5rem;font-size:1rem}}
+main{outline:none}
+.page{display:none;animation:in .5s ease}
+.page.on{display:block}
+@keyframes in{from{opacity:0}to{opacity:1}}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(2rem,6vw,5rem) clamp(1.1rem,4vw,2.5rem)}
+.narrow{max-width:66ch}
+h1,h2,h3{font-family:var(--disp);font-weight:500;line-height:1.12;margin:0 0 1rem;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-top:3.2rem;padding-top:1.4rem;border-top:1px solid var(--burg)}
+h3{font-size:1.4rem;margin-top:2rem}
+p{margin:0 0 1.15rem}
+.lede{font-size:1.25rem;color:var(--ivory)}
+.mute{color:var(--mute)}
+.hero{background:var(--black);border-bottom:1px solid var(--burg)}
+.hero .wrap{padding-top:clamp(3rem,10vw,8rem);padding-bottom:clamp(3rem,8vw,6rem)}
+.hero h1{font-size:clamp(3rem,11vw,8rem);line-height:.95;max-width:11ch}
+.hero h1 em{display:block;font-size:.28em;font-style:italic;color:var(--mute);margin-top:1.4rem;line-height:1.3;max-width:34ch}
+.thesis{border-left:3px solid var(--burg2);padding:.2rem 0 .2rem 1.4rem;margin:2.2rem 0;font:italic 500 clamp(1.3rem,3vw,1.85rem)/1.4 var(--disp)}
+.thesis small{display:block;font:400 .85rem var(--body);font-style:normal;color:var(--mute);margin-top:.7rem}
+.frame{aspect-ratio:16/9;background:var(--black);border:1px solid var(--line);position:relative;margin:1.5rem 0}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame .ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:1.5rem;color:var(--mute);background:linear-gradient(135deg,var(--black),#2a0a12)}
+.still{aspect-ratio:2.39/1;background:linear-gradient(120deg,#0a0a0a,#2a0a12);border:1px solid var(--line);display:grid;place-content:center;text-align:center;padding:1rem;color:var(--mute);font-size:.9rem;margin:0}
+.still img{width:100%;height:100%;object-fit:cover;display:block}
+figure{margin:2rem 0}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.pair{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.pair figure{margin:1rem 0}
+blockquote.q{margin:1.6rem 0;padding-left:1.2rem;border-left:3px solid var(--burg2);font:italic 500 1.2rem/1.5 var(--disp)}
+blockquote.q cite{display:block;font:400 .85rem var(--body);font-style:normal;color:var(--mute);margin-top:.5rem}
+.card{background:var(--black);border:1px solid var(--burg);padding:1.2rem 1.4rem;margin:1.6rem 0;font:500 1.15rem/1.5 var(--disp)}
+.card b{color:#d96a7f;font-weight:500}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:.5rem}
+figure.portrait{max-width:260px;margin:1.6rem 0}
+.dedication{display:grid;gap:1.5rem;grid-template-columns:minmax(0,300px) 1fr;align-items:center;margin:3rem 0;padding:1.6rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dedication figure{margin:0}
+.dedication p{margin:.4rem 0}
+.dedication h2{border:0;padding-top:0;margin-top:0}
+figure.poster{float:right;width:230px;margin:.3rem 0 1rem 1.6rem}
+figure.poster img{width:100%}
+@media(max-width:640px){figure.poster{float:none;width:100%;max-width:260px;margin:1rem 0}}
+.clear{clear:both}
+.bib li,.l li{overflow-wrap:anywhere}
+@media(max-width:640px){.dedication{grid-template-columns:1fr}}
+.fill{background:rgba(143,34,56,.28);border-bottom:1px dashed var(--burg2);padding:0 .2em}
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:2rem 0}
+.grid a{background:var(--black);padding:1.5rem;text-decoration:none;display:block;transition:background .25s}
+.grid a:hover,.grid a:focus-visible{background:var(--burg)}
+.grid strong{display:block;font:500 1.35rem var(--disp);margin-bottom:.3rem}
+.grid span{font-size:.95rem;color:var(--mute)}
+.grid a:hover span{color:var(--ivory)}
+details{border:1px solid var(--line);background:var(--char2);padding:.2rem 1.2rem;margin:1rem 0}
+summary{cursor:pointer;padding:.8rem 0;font-weight:600}
+ol.q li,ul.l li{margin-bottom:.8rem}
+ul.l{padding-left:1.2rem}
+.bib{list-style:none;padding:0}
+.bib li{padding-left:2rem;text-indent:-2rem;margin-bottom:1rem}
+.btn{display:inline-block;background:var(--burg);color:var(--ivory);padding:.8rem 1.4rem;text-decoration:none;border:1px solid var(--burg2);margin:.3rem .5rem .3rem 0}
+.btn:hover{background:var(--burg2)}
+footer{background:var(--black);border-top:1px solid var(--burg);padding:2rem clamp(1rem,4vw,3rem);font-size:.9rem;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="bar">
+  <a class="brand" href="#home">What Cannot Be Named</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Exhibition sections"><ul>
+    <li><a href="#home">Exhibition</a></li>
+    <li><a href="#analysis">The Analysis</a></li>
+    <li><a href="#film">The Film</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#related">Related Studies</a></li>
+    <li><a href="#interview">The Interview</a></li>
+    <li><a href="#project">The Project</a></li>
+    <li><a href="#researcher">The Researcher</a></li>
+  </ul></nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<section class="page" id="home" aria-labelledby="t-home">
+  <div class="hero"><div class="wrap">
+    <h1 id="t-home">What Cannot Be Named<em>Shin Godzilla, queer subtext, and the pain of an unclassifiable existence</em></h1>
+    <p class="mute">DMD 400 Capstone &middot; Chase von Beulwitz &middot; Penn State World Campus</p>
+  </div></div>
+  <div class="wrap">
+    <figure><img src="stills/shin-godzilla-key-art.jpg" alt="The black silhouette of the creature from Shin Godzilla against a red background, beside the film’s title lettering" loading="lazy"><figcaption>Key art for <em>Shin Godzilla</em> (Toho Co., Ltd., 2016). &copy; Toho Co., Ltd. Used for criticism and education.</figcaption></figure>
+    <div class="narrow">
+      <p class="lede">In <em>Shin Godzilla</em>, a creature appears and every institution in Japan rushes to classify it. Each label fails. This exhibition follows that failure: what happens when a society cannot name what frightens it, and what happens when cinema names it for us.</p>
+      <p>The project combines close film analysis, theory, and an interview with Josiah Fuller. Together they ask what a society requires before it will acknowledge that something exists, and how images shape what people believe and do.</p>
+    </div>
+    <p class="lede narrow"><strong>Logline.</strong> A media-literacy analysis arguing that the horror of <em>Shin Godzilla</em> (2016) is not the creature but the institutional apparatus that cannot tolerate an unclassifiable existence: a society that names it, freezes it, and refuses to let it become.</p>
+    <blockquote class="thesis"><em>Shin Godzilla</em> asks what a society does when it meets a being whose very existence it cannot classify, and answers: it names it, contains it, and refuses to let it become.
+      <small>Central thesis</small></blockquote>
+
+    <h2>About this project</h2>
+    <div class="narrow">
+      <p>This website is the capstone. It holds the full research and analysis: the film, the frameworks, the interview, and the sources. It began as a plan for a narrated video essay and became a web exhibition so the research could be presented completely and read at the reader&rsquo;s own pace.</p>
+      <p><a class="btn" href="#analysis">Read the analysis</a><a class="btn" href="#interview">Hear from Josiah Fuller</a></p>
+    </div>
+
+    <section class="dedication" aria-labelledby="t-ded">
+      <figure><img src="stills/riggs.jpg" alt="Marlon Riggs holding a video camera on location" loading="lazy"><figcaption>Marlon Riggs on the set of one of his films.</figcaption></figure>
+      <div>
+        <h2 id="t-ded" style="margin-top:0">Dedication</h2>
+        <p>This project is dedicated to the memory of Marlon Riggs (1957&ndash;1994), documentary filmmaker. His films <em>Ethnic Notions</em> (1986) and <em>Tongues Untied</em> (1989) examined how images shape the way Black people are seen, and how Black gay men speak for themselves.</p>
+      </div>
+    </section>
+
+    <h2>Explore the exhibition</h2>
+    <div class="grid">
+      <a href="#analysis"><strong>The Analysis</strong><span>What Cannot Be Named, in six movements</span></a>
+      <a href="#film"><strong>The Film</strong><span>Synopsis, Hideaki Anno, themes, subtext</span></a>
+      <a href="#research"><strong>Research and Critical Analysis</strong><span>Question, frameworks, bibliography</span></a>
+      <a href="#related"><strong>Related Studies</strong><span>Scholarship, documentaries, comparisons</span></a>
+      <a href="#interview"><strong>The Interview</strong><span>Josiah Fuller in conversation</span></a>
+      <a href="#project"><strong>The Academic Project</strong><span>DMD 400 at Penn State</span></a>
+      <a href="#researcher"><strong>The Researcher</strong><span>Why this project exists</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ANALYSIS -->
+<section class="page" id="analysis" aria-labelledby="t-an"><div class="wrap">
+  <h1 id="t-an">What Cannot Be Named</h1>
+  <p class="lede narrow"><em>Shin Godzilla</em>, queer subtext, and the pain of an unclassifiable existence.</p>
+  <div class="narrow">
+  <h2>Before the name</h2>
+  <figure><img src="stills/s1f1.jpg" alt="A long conference table of officials in dark suits in a cabinet meeting room" loading="lazy"><figcaption>Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure>
+  <p>A creature is tearing through the city, and the people in charge are busy deciding what to call it. Not how to stop it. Not how to help the people in its path. What to call it. Everyone in this room is certain the right word will make this manageable.</p>
+  <p>A name is a category. A category is a procedure. And a procedure means nobody has to sit in the discomfort of not knowing. Watch this scene long enough and what feels familiar is not the monster. It is the room.</p>
+  <p><strong>Why must it be named before anyone will respond to it?</strong> What does a society require before it will acknowledge that something exists? Hold that question.</p>
+
+  <h2>The thesis</h2>
+  <figure><img src="stills/s2f1.jpg" alt="A lone figure in a suit stands before a vast field of rubble after the creature’s attack" loading="lazy"><figcaption>Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure>
+  <p>When <em>Shin Godzilla</em> came out in 2016, critics settled quickly into a comfortable reading: this is a movie about Fukushima. That reading is right, as far as it goes. But it describes what happened. It does not describe the logic underneath. Every time the creature changes, the officials stop and reassess, and every assessment is out of date before they finish it. The film keeps asking what this thing is. It never lets anyone answer.</p>
+  <div class="card"><em>Shin Godzilla</em> asks what a society does when it meets a being whose very existence it cannot classify, and answers: it <b>names</b> it, <b>contains</b> it, and <b>refuses to let it become</b>.</div>
+  <p>So this analysis goes beneath the surface, to the logic that makes the surface possible.</p>
+
+  <h2>The lens: who needs a monster?</h2>
+  <figure><img src="stills/s3f3.jpg" alt="Godzilla in black and white towering over the National Diet Building in the 1954 original film" loading="lazy"><figcaption>Still from <em>Gojira</em> (Toho Co., Ltd., 1954), used for critical commentary.</figcaption></figure>
+  <p>Horror has always been good at showing a society what it would rather not say out loud. In <em>Monsters in the Closet</em> (1997), Harry Benshoff traces how horror cinema has long linked the monstrous with homosexuality. Monsters carry the fears a culture cannot face directly: fears about sexuality, about difference, about people who do not fit the picture of normal. A monster frightens us not only because of what it does, but because of what the world around it is afraid it means.</p>
+  <p>That changes the question. It is no longer “what is this monster?” It becomes “who needed a monster, and why?”</p>
+  <blockquote class="q">When you look at the images, just totally dehumanizing… [audiences] would assume that these images were accurate.<cite>Josiah Fuller, on early Hollywood’s images of Black Americans (video interview, 00:00:35 to 00:01:27)</cite></blockquote>
+  <p>The film is fiction. The mechanism is not. Show people a picture often enough, and they stop thinking it is a picture.</p>
+  <p><strong>A careful claim.</strong> This reading examines the mechanism of portraying difference as dangerous. It does not make non-normative existence the danger. The essay critiques the classifying apparatus, never the classified being. It is also not saying that Godzilla is trans, or Black, or disabled, or an immigrant. An allegorical reading says X equals Y. A structural reading asks what a film shares with real histories of othering: the machinery that makes something unfamiliar look monstrous. In this film, that machinery is on screen the whole time. Watch the room, not just the creature.</p>
+
+  <h2>Being as becoming</h2>
+  <div class="pair"><figure><img src="stills/s4f2.jpg" alt="The creature’s second form crawling through a flooded street" loading="lazy"><figcaption>Second form. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure><figure><img src="stills/s4f4.jpg" alt="Officials seated in a dim conference room" loading="lazy"><figcaption>The room, again. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure></div>
+  <p>The first form comes out of the water barely recognizable. It slides, it flails, it seems to be learning its own body in front of us. The first thing the film does is take away the one thing an institution needs most: a stable identity. Then it changes, and changes again. This Godzilla is not an entity. It is a process.</p>
+  <p>Every new form wipes out the last assessment. Each time, the room is certain it has finally caught up, and each time the creature has already moved on. They keep trying to fix an identity onto something whose existence is transformation.</p>
+  <p>The philosopher Judith Butler writes about this under the word <em>intelligibility</em>. Social norms decide whose identity is easy to recognize and whose has to be explained (Butler 23–24). Some people are simply understood. Others spend their lives translating. The tiring part is rarely the explaining. It is knowing that no explanation will be enough for someone who has already decided what you are supposed to be.</p>
+  <p>The creature’s crime is never what it does. It is that it will not hold still. And that may be the film’s most uncomfortable idea: something does not become legitimate because someone finally understands it. It was already real.</p>
+
+  <h2>Containment: binding the god</h2>
+  <div class="pair"><figure><img src="stills/s5f1.jpg" alt="Blood spread across a car windshield and the street" loading="lazy"><figcaption>Blood. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure><figure><img src="stills/s5f3.jpg" alt="The creature locked in place beside Tokyo Station, wrapped in cranes and equipment" loading="lazy"><figcaption>Operation Yashiori. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure></div>
+  <p>This creature’s body is grotesque. Its transformations look painful. Blood pours out of it and spreads through the water, leaving contamination in its wake. The theorist Julia Kristeva calls the disturbance of something that breaks the line between acceptable and unacceptable <em>abjection</em> (Kristeva 4). Godzilla’s blood and its shifting body break every line the government is trying to hold.</p>
+  <p>Then there is the rage. The atomic breath fires, the city burns, the sky turns purple. The film never tells us what Godzilla feels, and this analysis does not pretend it does. What the film shows is a body that is strained, unfinished, and alone. Anger is easier for the world to condemn than the thing that produced it, and sadness and anger are not opposites. They live in the same body at the same time.</p>
+  <p>So the government decides it must be contained. That is Operation Yashiori, named for the rope that binds a god: classification as binding. Trains, cranes, and drones pour coagulant into the creature’s blood. Bombs fail. Missiles fail. What works is making the becoming stop. The coagulant does not end a life. It arrests a trajectory.</p>
+  <p>The institution offers exactly two options: become legible, or stop. Godzilla does not stop by choice. It is stopped. There is a difference between being accepted and being tolerated, between being understood and being allowed to exist as long as you do not challenge anyone’s expectations.</p>
+
+  <h2>The tail: refused futures</h2>
+  <figure><img src="stills/s6f1.jpg" alt="The frozen creature standing in the ruined city in the film’s final shot" loading="lazy"><figcaption>Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure>
+  <p>The film ends on a single held image: Godzilla, frozen, standing in a ruined city. Most viewers see a corpse. The threat is over, and the institution has done its job. Look at the tail.</p>
+  <div class="pair"><figure><img src="stills/s6f2.jpg" alt="The creature’s tail seen from below" loading="lazy"><figcaption>The tail. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure><figure><img src="stills/s6f3.jpg" alt="Small humanoid figures emerging from the tip of the tail" loading="lazy"><figcaption>Mid-emergence. Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure></div>
+  <p>Small, human-like figures are emerging from the end of it. Another transformation, started and never finished. Godzilla was not finished. It was becoming something else, and it was stopped in the middle of arriving. What the last shot shows is not a monster’s corpse. It is an arrested future. Frozen mid-becoming, the creature is the thesis made flesh, and the frozen tail is that refusal, photographed.</p>
+  <p>There is a particular kind of loss in an unfinished future. It is not only that someone was stopped. It is that no one gets to find out who they might have been. For some people, that is not only a story.</p>
+
+  <h2>The mechanism today</h2>
+  <p>The question is structural: what does a society do when it meets something it cannot classify? Godzilla gives one answer: the institution contains it, and the creature never gets to speak. Josiah Fuller’s interview shows the other side. In the images he describes, the label sticks all too well, and real people were classified in advance as less serious, less capable, less human. One case refuses a being the chance to become. The other refuses people the chance to be seen as whole. And unlike Godzilla, Josiah can tell us what that does.</p>
+  <blockquote class="q">I’m sure that some of those images played a role in a lot of the decisions people made. Both politically, socially, in terms of the housing industry, in terms of employment, in terms of school admissions.<cite>Josiah Fuller (video interview, 00:03:38 to 00:04:11)</cite></blockquote>
+  <blockquote class="q">These people are a joke. They can’t be taken seriously. Definitely not on the same intellectual or academic footing and, not deserving of equal rights or even to be taken seriously.<cite>Josiah Fuller (video interview, 00:04:23 to 00:04:54)</cite></blockquote>
+  <p>Images like these do not stay on the screen. They travel into the decisions people make. You can see the same reflex in today’s coverage: the category comes before the person, and the name before the being. Listen for containment language such as contagion and threat.</p>
+  <p>Think about the stories that went untold. Black and queer characters on screen as sidekicks, as punchlines, as cautionary tales, almost never as whole people. Imagine seeing people who are angry, tender, funny, romantic, flawed, and fully human. Imagine seeing futures. Wanting that is not small. It is wanting to be imagined by the people who make the pictures.</p>
+  <p>So ask whether the anger is about anything the person did, or about the fact that they will not hold still. That is media literacy at its deepest: not spotting what an image says, but asking what it gives us permission to believe.</p>
+
+  <h2>Coda</h2>
+  <p>Why must it be named before anyone will respond to it? Here is what the film leaves us with. Not every life needs an explanation. Not every identity needs a defense. And not everything unfamiliar is something to fear. You can be unfinished and still be real. If you have ever been the thing in the room people did not know how to name, hear this: you were never the problem.</p>
+  <p>The work should not fall on the person to become easier to understand. It should fall on the world to get better at looking. What cannot be named is not something that should not exist. And what we refuse to understand may be exactly what we most need to see.</p>
+  <div class="card">A being does not exist until it can be classified.<br>What cannot be classified must be contained.<br>And what cannot be contained… <b>is not allowed to become.</b></div>
+  <p><a class="btn" href="#interview">Hear from Josiah Fuller</a><a class="btn" href="#research">Research and sources</a></p>
+  </div>
+</div></section>
+
+<!-- FILM -->
+<section class="page" id="film" aria-labelledby="t-film"><div class="wrap">
+  <h1 id="t-film">The Film: Shin Godzilla</h1>
+  <p class="lede narrow">A disaster film about meetings, procedure, and a creature that keeps changing before anyone can decide what to call it.</p>
+  <figure><img src="stills/s1f2.jpg" alt="A government official in a suit looks off-screen with a tense expression" loading="lazy"><figcaption>Still from <em>Shin Godzilla</em> (Toho Co., Ltd., 2016), used for critical commentary.</figcaption></figure>
+  <div class="narrow">
+  <h2>Synopsis and production</h2>
+  <figure class="poster"><img src="stills/shin-godzilla-poster.jpg" alt="Poster-style artwork of the creature from Shin Godzilla rearing up with purple light, above a dark city skyline" loading="lazy"><figcaption>Poster-style artwork of the creature from <em>Shin Godzilla</em>. Artist not credited.</figcaption></figure>
+  <p><em>Shin Godzilla</em> (<em>Shin Gojira</em>) was released by Toho Co., Ltd. in Japan on July 29, 2016. A disturbance in Tokyo Bay becomes a creature that evolves through several forms and comes ashore. The story follows the officials, scientists, and bureaucrats who scramble to respond. Hideaki Anno wrote it and served as chief director, with Shinji Higuchi as co-director and director of the special effects. Critics read it quickly as a film about Fukushima and the 2011 disaster. It won seven Japan Academy Prizes in March 2017, the most of any nominee that year, including Picture of the Year and Director of the Year for Anno and Higuchi. It earned about $72 million at the Japanese box office and was Toho’s first Japanese Godzilla film in 12 years (Press Trust of India).</p>
+  <div class="clear"></div>
+  <h2>Hideaki Anno and his creative approach</h2>
+  <p>Anno is best known as the creator of <em>Neon Genesis Evangelion</em>. His work favors rapid cutting, dense on-screen text, and people caught inside systems larger than themselves. In this film, rooms full of officials, documents, and titles carry as much of the action as the creature does. Anno moves the focus away from the monster and into the conference room, where officials argue, form task forces, and wait for approval while the damage spreads. The film plays those scenes with both seriousness and irony.</p>
+  <p>The people who finally act are a team of scientists and technicians, outsiders and misfits whom the protagonist assembles to cut through the red tape. The pattern of outsiders against an institution runs through Anno’s earlier work, and the fast overlapping dialogue, on-screen text, and hard cuts carry the feeling of being overwhelmed by systems that talk past you.</p>
+  <p><strong>Interpretation.</strong> The rest of this section is my reading, not documented audience reception. The film shows institutions that cannot protect the people they serve, which may match the experience of groups those institutions have historically neglected. The misfit team succeeds because it sits outside the normal chain of command, so difference reads as capability and not as a defect. Crenshaw’s question (see the intersectionality note) applies here: whose experience does the film’s “we” leave out? In <em>Shin Godzilla</em> that “we” is the Japanese state, and nothing in the film addresses Black or queer identity directly.</p>
+  <h2>Themes, symbolism, and visual language</h2>
+  <ul class="l">
+    <li><strong>Naming and classification.</strong> Each new form of the creature outdates the last assessment.</li>
+    <li><strong>The institution as the horror.</strong> The room of officials is as frightening as the monster.</li>
+    <li><strong>Becoming.</strong> The creature is a process, not a stable entity, and the film ends on an unfinished transformation.</li>
+    <li><strong>Containment.</strong> Operation Yashiori, named for the rope that binds a god, freezes the creature in place.</li>
+    <li><strong>Visual language.</strong> Long shots of conference tables, evidence of paperwork, a final held image of the frozen tail.</li>
+  </ul>
+  <h2>Sexual diversity, subtext, and representation</h2>
+  <p>The film has no openly queer characters, and this project does not claim otherwise. The argument is structural. Following Harry Benshoff, horror has long used the monster to stage a culture’s fears about sexual difference. <em>Shin Godzilla</em> shows that machinery from the inside: an institution that names, contains, and refuses to let a being become. The analysis never equates the creature with any group. It reads the mechanism, not the monster.</p>
+  <h2>Godzilla as a metaphor for alienation and marginalization</h2>
+  <p>Godzilla never speaks. Every faction speaks about it. It is studied, named, managed, and frozen. Its rage reads, under the surface, as a body that is strained, unfinished, and alone. The film invites the question of who is positioned the same way off screen, and who gets to do the naming.</p>
+  <p><a class="btn" href="#analysis">Read the full analysis</a></p>
+  </div>
+</div></section>
+
+<!-- RESEARCH -->
+<section class="page" id="research" aria-labelledby="t-research"><div class="wrap">
+  <h1 id="t-research">Research and Critical Analysis</h1>
+  <div class="narrow">
+  <h2 style="margin-top:2rem">Central research question</h2>
+  <p class="lede">What does a society do when it meets a being whose very existence it cannot classify, and why must something be named before anyone will respond to it?</p>
+  <h2>Theoretical frameworks</h2>
+  <h3>Queer monster theory</h3>
+  <p>Harry Benshoff’s <em>Monsters in the Closet</em> (1997) traces how horror cinema has linked the monstrous with homosexuality. The monster carries the fears a culture cannot face directly. This analysis follows that approach and shifts the question from “what is the monster?” to “who needed a monster, and why?”</p>
+  <h3>Intelligibility</h3>
+  <p>Judith Butler uses the idea of intelligibility to describe how social norms decide whose identity is easy to recognize and whose must be explained (Butler 23–24). In the film, the officials’ need to classify each new form is an institution demanding legibility.</p>
+  <h3>Abjection</h3>
+  <p>Julia Kristeva defines abjection as the disturbance caused by what breaks the line between acceptable and unacceptable, and what disrupts identity, system, and order (Kristeva 4). Godzilla’s blood and shifting body do this to the government’s categories.</p>
+  <h3>Allegorical and structural reading</h3>
+  <p>An allegorical reading says X equals Y. A structural reading asks what a film shares with real histories of othering. This project uses the structural approach, and it critiques the classifying apparatus, never the classified being.</p>
+  <h2>Case study selection and textual evidence</h2>
+  <p>The case study is <em>Shin Godzilla</em> (2016). Its thesis, tested against five points of evidence from the film:</p>
+  <div class="card"><em>Shin Godzilla</em> asks what a society does when it meets a being whose very existence it cannot classify, and answers: it <b>names</b> it, <b>contains</b> it, and <b>refuses to let it become</b>.</div>
+  <ol class="q">
+    <li><strong>Existence requires classification before it is acknowledged.</strong> The naming debates (“what do we even call it?”) are not a prelude to the response. They are the response’s first act. The creature does not officially exist for the government until it has a name and a category. Legibility is the precondition for being permitted to exist.</li>
+    <li><strong>The being refuses fixed identity.</strong> Godzilla evolves mid-film, from aquatic to bipedal to something else entirely. It is not an entity but a process, a becoming. The officials keep revising their assessments not because they are incompetent, but because they are trying to fix an identity onto something whose existence is ongoing transformation, the opposite of an institutional category. This is where the queer-theory grounding applies: existing as becoming, outside prescribed categories, is the condition queer theory names.</li>
+    <li><strong>The blood is the trace of a being that cannot be made clean.</strong> Contaminating, chemically strange, and uncontainable, it marks every surface it touches. This is abjection: a being whose existence leaves residue that the established order can neither absorb nor erase.</li>
+    <li><strong>The tail ending is arrested becoming.</strong> The frozen final form, with humanoid figures emerging from the tail, is the film’s most explicit image. It is not a monster’s corpse but an arrested future, an existence stopped mid-arrival. The horror of the final shot is not what Godzilla was, but what it was about to become: a mode of being the society could not allow to arrive.</li>
+    <li><strong>The institutional response is the real monster.</strong> The panic meetings, the chain-of-approval paralysis, and the American pressure to use nuclear force show where the film’s critical energy lands: on the response, not the creature. Godzilla barely chooses to attack. It simply exists and is metabolized through Tokyo. Its being is treated as the crime, and the institutions supply the violence.</li>
+  </ol>
+  <h2>Sexual diversity, race, and intersecting readings</h2>
+  <p>The analysis does not claim that Godzilla is trans, Black, disabled, or an immigrant. The shared element is the mechanism: the category comes before the person, and the name before the being. Josiah Fuller’s account of early images of Black Americans shows the same machinery at work in real life, where labels spread into housing, employment, and school admissions. Kimberlé Crenshaw’s concept of intersectionality, introduced in her 1989 critique of antidiscrimination law, explains why this matters. Frameworks that treat race and sex as separate categories fail the people who live at the intersection of both (Crenshaw). The same question can be put to the film: which identities does its bureaucratic, state-centered “we” cover, and which does it leave out? That is a reading of the film’s omissions, not a claim about its characters.</p>
+  <h2>Black queer representation in cinema</h2>
+  <p>Black and queer characters have often appeared on screen as sidekicks, punchlines, and cautionary tales, almost never as whole people. Josiah’s interview documents the Black side of that history through the performers Stepin Fetchit, Mantan Moreland, and Willie Best. For the wider history of Black characters in horror, Robin R. Means Coleman’s <em>Horror Noire</em> traces Black American horror from the 1890s to the present (Means Coleman). It covers American film, so it offers a point of comparison here and not a direct reading of <em>Shin Godzilla</em>.</p>
+  <h2>Bibliography and citations</h2>
+  <ul class="bib">
+    <li>Benshoff, Harry M. <em>Monsters in the Closet: Homosexuality and the Horror Film.</em> Manchester University Press, 1997.</li>
+    <li>Butler, Judith. <em>Gender Trouble: Feminism and the Subversion of Identity.</em> 2nd ed., Routledge, 1999.</li>
+    <li>Crenshaw, Kimberlé. “Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics.” <em>University of Chicago Legal Forum</em>, vol. 1989, no. 1, 1989, pp. 139–67.</li>
+    <li>Eggert, Brian. &ldquo;Ganja &amp; Hess.&rdquo; <em>Deep Focus Review</em>, 29 Oct. 2020, <a href="https://www.deepfocusreview.com/definitives/ganja-hess/">www.deepfocusreview.com/definitives/ganja-hess/</a>.</li>
+    <li>Fuller, Josiah. Telephone interview by Chase von Beulwitz. September 18, 2026.</li>
+    <li>Fuller, Josiah. Video interview by Chase von Beulwitz. October 3, 2026.</li>
+    <li><em>Ganja &amp; Hess.</em> Directed by Bill Gunn, 1973.</li>
+    <li><em>Gojira.</em> Directed by Ishirō Honda. Toho Co., Ltd., 1954.</li>
+    <li>Jionde, Elexus. “Black Horrors, Haunts, &amp; X-Files.” <em>YouTube</em>, uploaded by Intelexual Media, 6 Oct. 2026, <a href="https://youtu.be/B1FmlnQvZbE">youtu.be/B1FmlnQvZbE</a>.<br>—. <em>Intelexual Media</em>. <a href="https://www.intelexualmedia.com">www.intelexualmedia.com</a>. Accessed 18 Oct. 2026.</li>
+    <li>Kristeva, Julia. <em>Powers of Horror: An Essay on Abjection.</em> Translated by Leon S. Roudiez, Columbia University Press, 1982.</li>
+    <li>Linder, Douglas O. &ldquo;Testimony of Oscar Wilde on Cross Examination (April 3, 1895) (Literary Part).&rdquo; <em>Famous Trials</em>, <a href="https://famous-trials.com/wilde/346-literarypart">famous-trials.com/wilde/346-literarypart</a>.</li>
+    <li>Means Coleman, Robin R. <em>Horror Noire: A History of Black American Horror from the 1890s to Present.</em> 2nd ed., Routledge, 2023.</li>
+    <li>Murphy, Timothy S. &ldquo;Eye of the Kaiju: The Anthropomorphizing Gaze in <em>Shin Godzilla</em>.&rdquo; <em>Science Fiction Film and Television</em>, vol. 16, no. 3, 2023, pp. 229&ndash;49, <a href="https://doi.org/10.3828/sfftv.2023.14">doi.org/10.3828/sfftv.2023.14</a>.</li>
+    <li>Press Trust of India. “‘Shin Godzilla’ Takes Seven Japan Academy Prizes.” <em>Business Standard</em>, 5 Mar. 2017, <a href="https://www.business-standard.com/article/pti-stories/shin-godzilla-takes-seven-japan-academy-prizes-117030500206_1.html">www.business-standard.com/article/pti-stories/shin-godzilla-takes-seven-japan-academy-prizes-117030500206_1.html</a>.</li>
+    <li>Seager, River. &ldquo;Phantom Rides: Trains in the Work of Hideaki Anno.&rdquo; <em>[in]Transition: Journal of Videographic Film &amp; Moving Image Studies</em>, vol. 12, no. 1, 2025, <a href="https://doi.org/10.16995/intransition.17342">doi.org/10.16995/intransition.17342</a>.</li>
+    <li><em>The Secret of Dorian Gray</em> (also released as <em>Dorian Gray</em>). Directed by Massimo Dallamano, 1970.</li>
+    <li><em>Shin Godzilla.</em> Directed by Hideaki Anno and Shinji Higuchi. Toho Co., Ltd., 2016.</li>
+    <li>Shin, Yoobin. &ldquo;Abjection and Intersectional Identity in King Cobra&rsquo;s <em>Red Rack of Those Ravaged and Unconsenting</em>.&rdquo; <em>WRECK: On the Threshold</em>, vol. 5, no. 1, 2023, University of British Columbia.</li>
+  </ul>
+  </div>
+</div></section>
+
+<!-- RELATED -->
+<section class="page" id="related" aria-labelledby="t-related"><div class="wrap">
+  <h1 id="t-related">Related Studies and Video Essays</h1>
+  <div class="narrow">
+    <h2 style="margin-top:2rem">Similar academic research</h2>
+    <p>The scholarship in the bibliography forms the core. This project sits alongside queer monster theory and critical work on how horror stages difference.</p>
+    <h3>Journal articles consulted</h3>
+    <ul class="l">
+      <li>Timothy S. Murphy reads <em>Shin Godzilla</em> through what his title calls the anthropomorphizing gaze (Murphy).</li>
+      <li>River Seager&rsquo;s video essay follows trains as a recurring motif in Hideaki Anno&rsquo;s work, tied to introspection and psychological turmoil (Seager).</li>
+      <li>Kimberl&eacute; Crenshaw&rsquo;s essay is the source for the intersectionality note (Crenshaw).</li>
+      <li>Yoobin Shin applies Kristeva&rsquo;s abjection to a sculpture by the Black woman artist King Cobra. The article supports the link between abjection and intersectionality that this project draws, and it does not discuss film (Shin).</li>
+    </ul>
+    <h2>Documentaries and video essays</h2>
+    <ul class="l">
+      <li>Jionde, Elexus (Intelexual Media). <a href="https://youtu.be/B1FmlnQvZbE">“Black Horrors, Haunts, &amp; X-Files.”</a> YouTube. See the review below.</li>
+    </ul>
+    <h3>Review: “Black Horrors, Haunts, &amp; X-Files” by Elexus Jionde (Intelexual Media)</h3>
+    <figure><img src="stills/jionde.jpg" alt="Elexus Jionde with red hair speaking in front of a wall of old televisions, one showing a newspaper headline" loading="lazy"><figcaption>Frame from Jionde’s video, used for critical commentary. <a href="https://youtu.be/B1FmlnQvZbE">Watch on YouTube</a>.</figcaption></figure>
+    <p>Jionde’s video argues that Black Americans live inside horror, and that horror films, folklore, and real events are one continuous record of that fact. The structure is an anthology over a two-hour runtime. Segments on the LaLaurie mansion, the Dozier School, the Barnabet murders, Margaret Garner, and Nat Turner’s desecrated body alternate with film history: <em>Birth of a Nation</em>, <em>Blacula</em>, <em>Ganja &amp; Hess</em>, <em>Get Out</em>, <em>Sinners</em>. Each segment gets a title-less break and a music cue instead of a transition, so the viewer moves between the historical record and its fictional echoes without a signpost. That is the video’s central media literacy move, and it works because the pairings are specific. <em>The People Under the Stairs</em> is tied to the LaLaurie house through the suburban home that “everyone whispers about.” <em>Tales from the Hood</em> is tied to plantation tourism. <em>Beloved</em> is tied to Garner. The viewer learns to read a horror film as a response to a documented event.</p>
+    <p>The strongest craft decision is Jionde’s treatment of sources. She quotes primary documents (newspaper coverage, depositions, a French consul’s diary) and then names who benefited from the story as told. On LaLaurie, she argues the sensationalized legend let other enslavers see themselves as benevolent. On the Barnabet case, she shows how newspaper headlines about “voodoo horrors” manufactured a serial-killer narrative from a mentally ill teenager’s inconsistent confessions. This is direct, accountable framing, and it models the question a media literate viewer should ask of any story: who is telling it, and what does the telling do for them?</p>
+    <p>The video is weakest on discipline. Several segments, such as the Devil Man hysteria, the superstition list, and the organ donation section, drift toward catalog. The Claire Sylvia transplant material is anecdotal, and Jionde says as much, but it sits oddly beside the Bruce Tucker case, which is documented. Her sponsor read and the long Boone Hall tangent also break momentum. The first-person asides build a conversational voice, but they sometimes undercut the weight of the material around them. Her rage at plantation weddings is earned and effective, yet the Ryan Reynolds and Blake Lively section becomes a personal rant more than an analysis.</p>
+    <p>The closing thesis lands because the preceding evidence supports it: the pairing of Igbo Landing with flight folklore, Lewis Congo’s role as executioner, and Black Hope Cemetery shows horror as lived structure. The line about no book or film fully encapsulating Black existence reads as a conclusion earned rather than imposed.</p>
+    <h3>How it informs this project</h3>
+    <p>Jionde’s video shows the same question this project asks of <em>Shin Godzilla</em>: who is telling the story, and what does the telling do for them? Jionde pairs documented events with the films that echo them, and that taught me to read <em>Shin Godzilla</em> the same way: the conference rooms, the naming debates, and the frozen final image are a response to a real history of how institutions treat what they cannot classify. Her video also shows how subtext and subliminal language work in film. A horror image can carry a judgment about Black life without ever stating it, and the same is true of the way a monster is framed. That connects this project to subaltern publics, the people who are pictured by media far more often than they are heard in it. Josiah Fuller’s interview and Jionde’s anthology both show what that picturing does, and my analysis asks what it does when the unclassifiable being on screen is made to stand in for them.</p>
+    <h2>Comparative film analysis</h2>
+    <p><em>Shin Godzilla</em> can be read beside the 1954 <em>Gojira</em>, the original, and beside classic Hollywood monster films, where the monster has long carried a culture’s fears about sexual difference.</p>
+    <h3>Three beings that do not fit</h3>
+    <p>Reading <em>Shin Godzilla</em> beside <em>Ganja &amp; Hess</em> (Bill Gunn, 1973) and <em>The Secret of Dorian Gray</em> (Massimo Dallamano, 1970) shows what this project means by a being that cannot be classified. These are comparison points, not claims of influence. The films come from three different countries and decades.</p>
+    <p>In <em>Ganja &amp; Hess</em>, Dr. Hess Green, a wealthy Black anthropologist, becomes a vampire after his assistant stabs him with an ancient ceremonial dagger. Unlike Godzilla, Hess speaks, so the film can show what his new existence costs him. He tries to return to the church and dies standing before a cross. The institution that should name and absolve him has no place for what he has become. His lover Ganja, who is also turned, survives, so the film leaves the door to becoming open. I also read the film as queer. The vampire has long stood in for sexual difference in horror, the tradition Benshoff traces, and <em>Ganja &amp; Hess</em> puts a Black vampire at its center. Its director, Bill Gunn, is described by the critic Brian Eggert as a gay Black man (Eggert), and Hess is a wealthy Black man who is not the aristocratic seducer of earlier screen vampires. Read beside Josiah Fuller&rsquo;s account of early cinema&rsquo;s caricatures, Gunn&rsquo;s film gives a Black character the interior life those images denied.</p>
+    <p><em>The Secret of Dorian Gray</em> updates Wilde&rsquo;s novel to early-1970s London. Dorian stays unmarked while his portrait absorbs the damage of his life, and the film ends with him stabbing himself in front of it. In my reading, Dorian is an allegory for &ldquo;the other.&rdquo; The film shows him having sex with men, and Wilde&rsquo;s novel has long been read as queer; Edward Carson put it to Wilde in cross-examination at his 1895 libel trial (Linder). The portrait works like a closet: what cannot be acknowledged is moved out of sight and kept hidden. That makes it a direct echo of Benshoff&rsquo;s <em>Monsters in the Closet</em>. Where <em>Shin Godzilla</em>&rsquo;s institutions expose and contain the being in public, Dorian&rsquo;s world forces it into hiding.</p>
+    <p>Blood runs through all three films, and Kristeva&rsquo;s abjection fits each one. Godzilla&rsquo;s blood contaminates the city, Hess&rsquo;s blood is craving and addiction, and Dorian opens with bloody hands. The endings differ. Godzilla is frozen mid-transformation, Hess dies at a cross while Ganja goes on, and Dorian destroys himself.</p>
+    <p>The difference that matters most is that Godzilla never speaks. <em>Shin Godzilla</em> shows the apparatus that names, contains, and refuses to let a being become. The other two films show the person inside that apparatus.</p>
+    <h2>How this project contributes</h2>
+    <p>Most writing on <em>Shin Godzilla</em> reads it as a Fukushima allegory. This project looks beneath that reading to the act of naming itself, and connects it to media literacy: asking what an image gives us permission to believe.</p>
+  </div>
+</div></section>
+
+<!-- INTERVIEW -->
+<section class="page" id="interview" aria-labelledby="t-int"><div class="wrap">
+  <h1 id="t-int">The Interview: Josiah Fuller</h1>
+  <div class="narrow">
+  <figure><img src="stills/s3f4.jpg" alt="Josiah Fuller speaking on camera in a gray jacket" loading="lazy"><figcaption>Josiah Fuller during the video interview, October 3, 2026.</figcaption></figure>
+  <h2 style="margin-top:2rem">Introduction</h2>
+  <p>Josiah Fuller is a Chicago higher education and student services professional and a film enthusiast. I interviewed him twice: by phone on Friday, September 18, 2026, on the subject of nonverbal language (what is communicated without ever being vocalized), and again on video on Saturday, October 3, 2026.</p>
+  <h2>Background and relevant experience</h2>
+  <p>Josiah Fuller is a higher education and student services professional, born and raised on Chicago’s South Side and the son of a Baptist minister. A United States Navy veteran and first-generation college graduate, Josiah understands firsthand the importance of guidance, encouragement, and access to educational opportunities. Although he demonstrated academic potential as a student, he often lacked the direction and support needed to navigate the educational system. That experience helped shape his commitment to making the college journey more accessible for students from backgrounds and circumstances similar to his own.</p>
+  <p>With nearly three decades of experience in education and student services, Josiah has dedicated his career to advising, mentoring, and helping students reach their academic and personal goals. His experience spans elementary, middle, and high school students, as well as community college and university populations. Throughout his career, he has helped hundreds of students prepare for college, navigate admissions and financial aid, transition from community colleges to four-year universities, adjust to campus life, and overcome barriers to academic success. His professional background includes leadership roles at Moraine Valley Community College, Saint Xavier University, and Triton College, where he directed student support, college access, and transfer programs.</p>
+  <p>Josiah holds a Bachelor of Arts in Business Administration from the Illinois Institute of Technology and a Master of Arts in Inner City Studies from Northeastern Illinois University. In addition to his higher education experience, he has served in public-sector grant management, overseeing federally and state-funded programs and supporting compliance, accountability, and program operations. Whether working with students, families, educational institutions, or community organizations, Josiah remains committed to service, mentorship, educational opportunity, and helping others recognize and reach their full potential.</p>
+  <h2>Why I selected him</h2>
+  <p>Josiah brings the analysis out of the film and into real life. Godzilla never speaks, so the film cannot tell us what being classified in advance does to a person. Josiah can. He has thought for years about how early films portrayed Black Americans and what those images did to audiences. I chose him because he is a film enthusiast who is very knowledgeable about Black cinema history and has tremendous insight into subliminal messaging and how to interpret it.</p>
+  <h2>Interview summary</h2>
+  <p class="mute">This summary draws on my phone interview with Josiah on September 18, 2026 and on my follow-up research. The excerpts and full transcript below come from a separate recorded interview on October 3, 2026, of which about five minutes are transcribed here. Some points in the summary do not appear in that transcript.</p>
+  <p>Our conversation centered on the career and legacy of Stepin Fetchit, the stage name of the Black actor Lincoln Theodore Monroe Andrew Perry, and on how a performance built from silence, gesture, and posture became one of the most destructive images of Black humanity ever put on screen.</p>
+  <h3>Communication without words</h3>
+  <p>Josiah explained that Fetchit’s act was, at its core, a study in nonverbal communication. His signature characters never needed to speak to convey their message: the slouching shoulders, the shuffling gait, the drooping eyelids, the exaggerated physical laziness. All of it communicated one corrosive idea, that Black people were dim-witted, shiftless, and subhuman. Because the message was delivered through the body rather than words, Josiah argued, it was all the more insidious. Audiences absorbed these caricatures as observable truths, and the medium gave them a false authority. What was performed silently became, for many white viewers, evidence.</p>
+  <h3>Consequences</h3>
+  <p>Josiah maintained that the consequences were far from abstract. Fetchit’s minstrel-derived performances took stereotypes crafted in the era of blackface minstrelsy and translated them into Hollywood film. That gave the machinery of American racism a visual vocabulary it could point to, an allegedly comic proof that Black people deserved a subordinate place. He was clear that this was not victimless comedy. It functioned as cultural fuel for segregationist thinking during the decades when those structures were being challenged.</p>
+  <h3>The reward</h3>
+  <p>Josiah described the incentive surrounding it. Fetchit was paid handsomely, becoming the wealthiest Black actor in Hollywood and, by some accounts, the first Black millionaire in the industry. When challenged, Fetchit defended his work as “comedy,” a defense that was rejected even in his own time. Josiah pointed to a scene in a Tarzan film in which Mantan Moreland speaks on a telephone with a chimpanzee, and the chimpanzee is called a “colored boy.” The equation of Black humanity with an animal is the entire joke.</p>
+  <h3>The present day</h3>
+  <p>The most sobering part of the interview was the present. Josiah said he had read the comments under Fetchit’s videos on YouTube and found white viewers posting racist statements about Black people, using the footage as a pretext and justification. The stereotype is not a closed historical chapter. It remains a functional tool, circulating and doing its work nearly a century later.</p>
+  <h3>What I took from it</h3>
+  <p>The interview reframed my understanding of nonverbal communication and subtextual language. What the body performs can speak louder than any script, and Fetchit’s stage body, in slouching silence, articulated a lie that America spent generations believing. Recognizing how that lie was constructed, rewarded, and perpetuated is a necessary step toward dismantling the assumptions it still carries.</p>
+  <h2>Key outcomes</h2>
+  <p>Josiah offered a personal analysis of how early cinema used dehumanizing caricatures of African Americans to reinforce social hierarchies and ideas of intellectual inferiority. He argued that these images were not merely jokes. They worked as subliminal tools that fed real-world discrimination in housing, employment, and education.</p>
+  <h3>Cinematic tropes</h3>
+  <ol class="q">
+    <li><strong>Dehumanizing imagery.</strong> Early films portrayed African Americans as jokes and as intellectual inferiors who could not compete on equal moral or academic footing.</li>
+    <li><strong>Specific examples.</strong> Josiah named Lincoln Perry (Stepin Fetchit), Willie Best, and Mantan Moreland as performers whose roles were fundamentally dehumanizing. He singled out a Tarzan film scene in which Moreland speaks with a chimpanzee, and the chimpanzee is called a “colored boy.” He described it as particularly disturbing.</li>
+    <li><strong>Performance versus reality.</strong> Josiah noted the jarring contrast between the exaggerated, caricatured voices used in these films and the actors’ ordinary voices in real-life interviews.</li>
+  </ol>
+  <h3>Societal and psychological impact</h3>
+  <ol class="q">
+    <li><strong>Subliminal communication.</strong> The images told white audiences that African Americans did not deserve equal rights and were, in his words, only slightly above animals.</li>
+    <li><strong>Psychological effect.</strong> The images affected the psyche of the people portrayed and of the audiences who watched, and may still shape perceptions today.</li>
+    <li><strong>Systemic influence.</strong> In a media landscape with few alternatives, these images likely informed political and social decisions, including school admissions and the housing industry.</li>
+  </ol>
+  <h2>Selected excerpts</h2>
+  <p class="mute">Lightly trimmed from the full transcript below (stutters and false starts removed). Timecodes are from the recording.</p>
+  <blockquote class="q">When you look at the images, just totally dehumanizing, and you think about the effect that this may have had on not only African-Americans who were portrayed in this way, but actually effect on others who watch these images and had no experience with that… Americans and would assume that these images were accurate.<cite>00:00:35 to 00:01:27</cite></blockquote>
+  <blockquote class="q">It was just something burned in my memory that I will never forget.<cite>00:01:54 to 00:02:36, on the Tarzan scene with Mantan Moreland</cite></blockquote>
+  <blockquote class="q">I’m sure that some of those images played a role in a lot of the decisions people made. Both politically, socially, in terms of the housing industry, in terms of employment, in terms of school admissions.<cite>00:03:38 to 00:04:11</cite></blockquote>
+  <blockquote class="q">It’s more than comedy. If you really examine what those images are saying, and what those images represent.<cite>00:04:23 to 00:05:01</cite></blockquote>
+  <details><summary>Full transcript</summary>
+    <p class="mute">Auto-generated transcript of about five minutes of the interview, with timecodes. Obvious transcription errors are corrected in [brackets] and everything else is as transcribed. Speaker: Josiah Fuller.</p>
+    <p><strong>00:00:00 to 00:00:35</strong><br>Yes. Talking to. About the images of African-Americans in early films. It was really just kind of an astounding, revelation to me. I remember after college, I was born in the late 60s, but after college, I watched a documentary that included some images from early films of African-Americans and how they were being, portrayed and the qualities that they said that they had.</p>
+    <p><strong>00:00:35 to 00:01:27</strong><br>And, was really, really shocking to me. Particularly, there were several actors that, that stand out stepping featured [Stepin Fetchit] whose actual name was Lincoln. Lincoln Perry had several middle names as well, but, Lincoln. Perry, Mantan, Worland [Mantan Moreland]. There were some steppin Fetchit [Stepin Fetchit] imitators, Willie Best and some others who are. When you look at the images, just totally dehumanizing, and you think about the effect that this may have had on not only, African-Americans who were portrayed in this way, but actually effect on others who, watch these images and had no experience with that.</p>
+    <p><strong>00:01:27 to 00:01:54</strong><br>Americans and, would assume that these images were accurate. It, it definitely watching it now through a modern lens. It was not funny at all. And, very new humanizing [very dehumanizing] many of the images. There's, one scene in particular that stands out to me with Mantan Moreland, where he was talking to a chimpanzee on the phone.</p>
+    <p><strong>00:01:54 to 00:02:36</strong><br>Chimpanzee. Cheetah. And that was when one of the Tarzan movies. And he called him a colored boy called the chimpanzee color boy in there. And it was just something burned in my memory that I will never forget. But these dehumanizing images, we wonder. I've always wondered, the effect that it's had on the psyche of not only people that day, but also their children and and what have you who saw these images and, either accepted or believe these images were funny.</p>
+    <p><strong>00:02:36 to 00:02:53</strong><br>And I do believe that those images do play a role even in the psyche, that people have, modern day and that's, that's where</p>
+    <p><strong>00:02:53 to 00:03:13</strong><br>One of the effects, I believe, is just dehumanizing that this person could never compete with me and an academic setting up, not on an equal, equal footing morally, emotionally, or, in any kind of way.</p>
+    <p><strong>00:03:14 to 00:03:38</strong><br>These characters, I mean, there were a joke. There was someone to be laughed at. They weren't considered. And any of the images I see where they were considered equals or people that were considered, to have the same thoughts or emotions or, feelings or aspirations as anyone else. I've heard that it was just a joke theory.</p>
+    <p><strong>00:03:38 to 00:04:11</strong><br>And that's very, very hard to accept, particularly in a time period where they weren't a lot of other images of African American and African Americans in the media. So it's just very, very difficult. And, I'm sure that some of those images played a role in a lot of the decisions people made. Both politically, socially, in terms of the housing industry, in terms of employment, in terms of school admissions.</p>
+    <p><strong>00:04:11 to 00:04:19</strong><br>I think it just kind of runs the gamut of what those images, the, the effect that those images may have had.</p>
+    <p><strong>00:04:19 to 00:04:23</strong><br>think and I, I really believe it.</p>
+    <p><strong>00:04:23 to 00:04:54</strong><br>It leads to, These people are a joke. They can't be taken seriously. Definitely not on the same intellectual or academic footing and, not deserving of equal rights or even to be taken seriously. Slightly above animals, if that. And, some people say, oh, well, no, they just know it. It's more than comedy.</p>
+    <p><strong>00:04:54 to 00:05:01</strong><br>If you really examine what those images are, what those images are saying, and what those images represent.</p>
+  </details>
+  <h2>His contribution to the research</h2>
+  <p>Josiah’s testimony turns the argument from description to consequence. The mechanism the film shows on screen, classification before the person, has a history in which images, and the bodies that perform them, travel into the decisions people make. His point about nonverbal language matters here because subtext works the same way: it carries a message no one has to say aloud.</p>
+  </div>
+</div></section>
+
+<!-- PROJECT -->
+<section class="page" id="project" aria-labelledby="t-proj"><div class="wrap">
+  <h1 id="t-proj">The Academic Project: Penn State</h1>
+  <div class="narrow">
+    <h2 style="margin-top:2rem">Penn State and World Campus</h2>
+    <p>This capstone was completed through the Digital Multimedia Design program at Penn State World Campus, Penn State&rsquo;s online campus, where I am pursuing a Bachelor of Design in Digital Multimedia Design.</p>
+    <h2>DMD 400 and its objectives</h2>
+    <p>DMD 400 is the capstone course of the Digital Multimedia Design program. Students choose the media or creative design field that interests them most and produce portfolio-quality work in it.</p>
+    <ul class="l">
+      <li>Demonstrate the creative capabilities and competencies built across the DMD program.</li>
+      <li>Complete a self-directed project, following a process similar to the one used in DMD 300.</li>
+      <li>Work to a high professional standard, with guidance on skills and workflow rather than technical instruction.</li>
+      <li>Use the framework, office hours, and feedback the course provides to plan, refine, and finish the project.</li>
+    </ul>
+    <h2>Professor Michael Collins</h2>
+    <p>Michael Collins is an Associate Teaching Professor in the Penn State Digital Multimedia Design program and was a founding faculty member of it. He guides DMD 400 students through their capstone projects with feedback, office hours, and resources.</p>
+    <p>His professional and academic background spans illustration, interactive media, graphic design, photography, video production, 3D animation, web, product design, digital fabrication, and New Media exhibition art. He is also a long-time committee member for ACM SIGGRAPH, which hosts the major computer graphics conferences SIGGRAPH and SIGGRAPH Asia, and he connects students to professionals across creative fields.</p>
+    <h2>Academic journey and project development</h2>
+    <p>The path began in performing arts and acting in DMD 100, moved through the brand identity project <em>Until There Was You</em> in DMD 300, and arrived at a critical media project. The capstone began as a narrated video essay and became this website, which holds all of the research and analysis.</p>
+    <h2>Acknowledgments</h2>
+    <ul class="l">
+      <li>Professor Michael Collins, DMD 400 instructor.</li>
+      <li>Marisa &ldquo;Ginger&rdquo; Tontaveetong, advisor and Animation Producer/Director at Slothique LLC.</li>
+      <li>Josiah Fuller, for his time, his insight, and his generous contribution to the interview at the center of this project.</li>
+      <li>Terry Watson, for assisting me with this project.</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- RESEARCHER -->
+<section class="page" id="researcher" aria-labelledby="t-res"><div class="wrap">
+  <h1 id="t-res">About the Researcher</h1>
+  <div class="narrow">
+    <p class="lede">I&rsquo;m Chase von Beulwitz, an undergraduate student at Pennsylvania State University World Campus, pursuing a Bachelor of Design in Digital Multimedia Design.</p>
+    <figure class="portrait"><img src="stills/portrait.jpg" alt="Portrait of Chase von Beulwitz in a black beanie, white shirt, black tie, and dark jacket" loading="lazy"><figcaption>Chase von Beulwitz</figcaption></figure>
+    <h2>Academic background</h2>
+    <p>I was the first person in my family to earn a high school diploma and the first to be accepted into a university. In 2018, I was inducted into The National Society of Collegiate Scholars.</p>
+    <h2>Film, history, sociology, and media literacy</h2>
+    <p>I&rsquo;m a film, history, and sociology enthusiast, and I&rsquo;m interested in how media reflects and shapes the societies that produce it. This site is my DMD 400 Capstone Project. It explores media literacy through an analysis of the 2016 film <em>Shin Godzilla</em>, with particular attention to the film&rsquo;s interpretive and subliminal language.</p>
+    <h2>Why I chose this film</h2>
+    <p>I chose this film because Godzilla stories often carry political and gender-neutral themes. These themes may appeal to subaltern publics and to people who are underrepresented in media. Through this project, I aim to show how close, critical viewing can reveal meaning beneath the surface of a film.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:cqv5150@psu.edu">cqv5150@psu.edu</a></p>
+    <p><a class="btn" href="#home">Return to the exhibition</a></p>
+  </div>
+</div></section>
+
+</main>
+<footer>
+  <p>&copy; 2026 Chase von Beulwitz. DMD 400 Capstone, Penn State World Campus. <em>Shin Godzilla</em> and <em>Gojira</em> film stills and artwork are &copy; Toho Co., Ltd. and are used for criticism and education under fair use. Contact: <a href="mailto:cqv5150@psu.edu">cqv5150@psu.edu</a></p>
+</footer>
+
+<script>
+var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+var links = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+var nav = document.getElementById('nav'), btn = document.getElementById('menu'), main = document.getElementById('main');
+var first = true;
+function route(){
+  var h = (location.hash||'#home').slice(1);
+  if(!pages.some(function(p){return p.id===h})) h='home';
+  pages.forEach(function(p){p.classList.toggle('on', p.id===h)});
+  links.forEach(function(a){ a.getAttribute('href')==='#'+h ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current') });
+  nav.classList.remove('open'); btn.setAttribute('aria-expanded','false');
+  var t = document.getElementById(h);
+  document.title = t.querySelector('h1').firstChild.textContent + ' | What Cannot Be Named';
+  window.scrollTo(0,0);
+  if(!first) main.focus({preventScroll:true});
+  first = false;
+}
+btn.addEventListener('click', function(){
+  var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o);
+});
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
